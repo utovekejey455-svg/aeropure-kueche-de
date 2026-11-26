@@ -1,19 +1,19 @@
-﻿const PRODUCTS = {
+const PRODUCTS = {
   "aquapure-ro-500": {
     id: "aquapure-ro-500",
     sku: "AP-DE-RO500",
     gtin: "4260789120014",
-    brand: "AeroPure KÃ¼chentechnik",
-    title: "AeroPure AquaPro 500â„¢ Auftisch-Umkehrosmose-Wasserfilter & HeiÃŸwasserspender",
-    shortTitle: "AeroPure AquaPro 500â„¢ RO-Wasserfilter",
+    brand: "AeroPure Küchentechnik",
+    title: "AeroPure AquaPro 500™ Auftisch-Umkehrosmose-Wasserfilter & Heißwasserspender",
+    shortTitle: "AeroPure AquaPro 500™ RO-Wasserfilter",
     price: 399.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2â€“4 Werktage (DHL Paket Deutschland)",
+    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
     image: "/aqua-front.webp",
     images: ["/aqua-front.webp", "/aqua-angle.webp"],
     url: "/produkt-aquapure-ro.html",
-    description: "5-stufiges Umkehrosmose-TischgerÃ¤t mit UV-C-Entkeimung und 3-Sekunden-SofortheiÃŸwasser. Keine Festwasserinstallation oder Bohrung erforderlich â€“ ideal fÃ¼r Mietwohnungen, Eigenheime und BÃ¼ros."
+    description: "5-stufiges Umkehrosmose-Tischgerät mit UV-C-Entkeimung und 3-Sekunden-Sofortheißwasser. Keine Festwasserinstallation oder Bohrung erforderlich – ideal für Mietwohnungen, Eigenheime und Büros."
   },
   "gefu-messerblock-pro": {
     id: "gefu-messerblock-pro",
@@ -25,7 +25,7 @@
     price: 329.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2â€“4 Werktage (DHL Paket Deutschland)",
+    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
     image: "/knife-kitchen.webp",
     images: [
       "/knife-kitchen.webp",
@@ -34,28 +34,28 @@
       "/knife-empty.webp"
     ],
     url: "/produkt-messerblock-pro.html",
-    description: "7-teiliges Profi-Messerset aus geschmiedetem deutschem Klingenstahl (X50CrMoV15) mit herausnehmbarem Lamelleneinsatz fÃ¼r hygienische Reinigung, KÃ¼chenschere und antibakteriellem Schneidebrett."
+    description: "7-teiliges Profi-Messerset aus geschmiedetem deutschem Klingenstahl (X50CrMoV15) mit herausnehmbarem Lamelleneinsatz für hygienische Reinigung, Küchenschere und antibakteriellem Schneidebrett."
   },
   "titaniumcook-pro-duo": {
     id: "titaniumcook-pro-duo",
     sku: "AP-DE-TC300",
     gtin: "4260789120038",
     brand: "TITANIUMCOOK Germany",
-    title: "TITANIUMCOOKâ„¢ Master-Duo Set (2x Reintitan Grade-1 Schneidebrett XL + M)",
-    shortTitle: "TITANIUMCOOKâ„¢ Grade-1 Reintitan-Set (2-tlg.)",
+    title: "TITANIUMCOOK™ Master-Duo Set (2x Reintitan Grade-1 Schneidebrett XL + M)",
+    shortTitle: "TITANIUMCOOK™ Grade-1 Reintitan-Set (2-tlg.)",
     price: 319.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2â€“4 Werktage (DHL Paket Deutschland)",
+    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
     image: "/titanium-board.webp",
     images: ["/titanium-board.webp"],
     url: "/produkt-titaniumcook-pro.html",
-    description: "100 % medizinisches Grade-1 Reintitan-Schneidebrett-Set (XL 39 Ã— 28 cm + M 34 Ã— 23 cm). Frei von Mikroplastik, porenfrei antibakteriell, klingenschonend und spÃ¼lmaschinenfest."
+    description: "100 % medizinisches Grade-1 Reintitan-Schneidebrett-Set (XL 39 × 28 cm + M 34 × 23 cm). Frei von Mikroplastik, porenfrei antibakteriell, klingenschonend und spülmaschinenfest."
   }
 };
 
 function formatEUR(val) {
-  return val.toFixed(2).replace(".", ",") + " â‚¬";
+  return val.toFixed(2).replace(".", ",") + " €";
 }
 
 function getCart() {
@@ -148,9 +148,9 @@ function updateCartUI() {
             <div class="cart-item-title"><a href="${item.url}">${item.title}</a></div>
             <div class="cart-item-price">${formatEUR(item.price)} <span style="font-size:0.75rem;color:#64748b;">inkl. MwSt.</span></div>
             <div class="cart-qty-controls">
-              <button class="qty-btn" type="button" onclick="changeCartQty('${item.id}', -1)" aria-label="Menge verringern">âˆ’</button>
+              <button class="qty-btn" type="button" onclick="changeCartQty('${item.id}', -1)" aria-label="Menge verringern">−</button>
               <span style="font-size:0.88rem;font-weight:600;">${item.qty}</span>
-              <button class="qty-btn" type="button" onclick="changeCartQty('${item.id}', 1)" aria-label="Menge erhÃ¶hen">+</button>
+              <button class="qty-btn" type="button" onclick="changeCartQty('${item.id}', 1)" aria-label="Menge erhöhen">+</button>
             </div>
           </div>
           <div style="font-weight:700;font-size:0.95rem;">${formatEUR(item.price * item.qty)}</div>
@@ -175,7 +175,7 @@ function updateCartUI() {
 
   if (checkoutList) {
     if (cart.length === 0) {
-      checkoutList.innerHTML = `<p style="color:#64748b;padding:12px 0;">Ihr Warenkorb ist leer. <a href="/#kollektion" style="color:#0284c7;text-decoration:underline;">Jetzt Produkte auswÃ¤hlen</a>.</p>`;
+      checkoutList.innerHTML = `<p style="color:#64748b;padding:12px 0;">Ihr Warenkorb ist leer. <a href="/#kollektion" style="color:#0284c7;text-decoration:underline;">Jetzt Produkte auswählen</a>.</p>`;
     } else {
       checkoutList.innerHTML = cart.map(item => `
         <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #e2e8f0;gap:12px;">
@@ -183,7 +183,7 @@ function updateCartUI() {
             <img src="${item.image}" alt="${item.title}" style="width:52px;height:52px;object-fit:contain;border:1px solid #e2e8f0;border-radius:8px;padding:4px;background:#f8fafc;">
             <div>
               <div style="font-weight:700;font-size:0.9rem;">${item.title}</div>
-              <div style="font-size:0.8rem;color:#64748b;">Art.-Nr.: ${item.sku} Â· Menge: ${item.qty}</div>
+              <div style="font-size:0.8rem;color:#64748b;">Art.-Nr.: ${item.sku} · Menge: ${item.qty}</div>
             </div>
           </div>
           <div style="font-weight:700;white-space:nowrap;">${formatEUR(item.price * item.qty)}</div>

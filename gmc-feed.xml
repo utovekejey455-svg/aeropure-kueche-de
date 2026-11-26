@@ -1,20 +1,20 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
   <channel>
-    <title>AeroPure KÃ¼chentechnik GmbH â€“ Google Merchant Center Feed Deutschland</title>
-    <link>https://aeropure-kueche.vercel.app</link>
-    <description>Offizieller Produktfeed fÃ¼r Google Merchant Center Deutschland (EUR, inkl. 19% MwSt., kostenloser DHL-Versand)</description>
+    <title>AeroPure Küchentechnik GmbH – Google Merchant Center Feed Deutschland</title>
+    <link>https://aeropure-kueche-de.vercel.app</link>
+    <description>Offizieller Produktfeed für Google Merchant Center Deutschland (EUR, inkl. 19% MwSt., kostenloser DHL-Versand)</description>
     <item>
       <g:id>AP-DE-RO500</g:id>
-      <g:title>AeroPure AquaPro 500 Auftisch-Umkehrosmose-Wasserfilter &amp; HeiÃŸwasserspender</g:title>
-      <g:description>5-stufiges Umkehrosmose-TischgerÃ¤t mit 0,0001 Î¼m RO-Membran, UV-C-Sterilisation und 3-Sekunden-SofortheiÃŸwasserspender. Steckerfertig ohne Festwasseranschluss.</g:description>
-      <g:link>https://aeropure-kueche.vercel.app/produkt-aquapure-ro.html</g:link>
-      <g:image_link>https://aeropure-kueche.vercel.app/aqua-front.webp</g:image_link>
-      <g:additional_image_link>https://aeropure-kueche.vercel.app/aqua-angle.webp</g:additional_image_link>
+      <g:title>AeroPure AquaPro 500 Auftisch-Umkehrosmose-Wasserfilter &amp; Heißwasserspender</g:title>
+      <g:description>5-stufiges Umkehrosmose-Tischgerät mit 0,0001 μm RO-Membran, UV-C-Sterilisation und 3-Sekunden-Sofortheißwasserspender. Steckerfertig ohne Festwasseranschluss.</g:description>
+      <g:link>https://aeropure-kueche-de.vercel.app/produkt-aquapure-ro.html</g:link>
+      <g:image_link>https://aeropure-kueche-de.vercel.app/aqua-front.webp</g:image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/aqua-angle.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>399.00 EUR</g:price>
-      <g:brand>AeroPure KÃ¼chentechnik</g:brand>
+      <g:brand>AeroPure Küchentechnik</g:brand>
       <g:gtin>4260789120014</g:gtin>
       <g:mpn>AP-DE-RO500</g:mpn>
       <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Water Coolers &amp; Dispensers</g:google_product_category>
@@ -31,12 +31,12 @@
     <item>
       <g:id>AP-DE-MB700</g:id>
       <g:title>AeroPure Solingen-Edition 7-teiliges Edelstahl-Messerblock-Set inkl. Schneidebrett</g:title>
-      <g:description>7-teiliges Profi-Messerset aus geschmiedetem deutschem Klingenstahl (X50CrMoV15) mit herausnehmbarem Lamelleneinsatz fÃ¼r hygienische Reinigung, KÃ¼chenschere und Schneidebrett.</g:description>
-      <g:link>https://aeropure-kueche.vercel.app/produkt-messerblock-pro.html</g:link>
-      <g:image_link>https://aeropure-kueche.vercel.app/knife-kitchen.webp</g:image_link>
-      <g:additional_image_link>https://aeropure-kueche.vercel.app/knife-studio.webp</g:additional_image_link>
-      <g:additional_image_link>https://aeropure-kueche.vercel.app/knife-lifestyle.webp</g:additional_image_link>
-      <g:additional_image_link>https://aeropure-kueche.vercel.app/knife-empty.webp</g:additional_image_link>
+      <g:description>7-teiliges Profi-Messerset aus geschmiedetem deutschem Klingenstahl (X50CrMoV15) mit herausnehmbarem Lamelleneinsatz für hygienische Reinigung, Küchenschere und Schneidebrett.</g:description>
+      <g:link>https://aeropure-kueche-de.vercel.app/produkt-messerblock-pro.html</g:link>
+      <g:image_link>https://aeropure-kueche-de.vercel.app/knife-kitchen.webp</g:image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/knife-studio.webp</g:additional_image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/knife-lifestyle.webp</g:additional_image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/knife-empty.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>329.00 EUR</g:price>
@@ -57,9 +57,9 @@
     <item>
       <g:id>AP-DE-TC300</g:id>
       <g:title>TITANIUMCOOK Master-Duo Set (2x Reintitan Grade-1 Schneidebrett XL + M)</g:title>
-      <g:description>100 % medizinisches Grade-1 Reintitan-Schneidebrett-Set (XL 39 Ã— 28 cm + M 34 Ã— 23 cm). Frei von Mikroplastik, porenfrei antibakteriell, klingenschonend und spÃ¼lmaschinenfest.</g:description>
-      <g:link>https://aeropure-kueche.vercel.app/produkt-titaniumcook-pro.html</g:link>
-      <g:image_link>https://aeropure-kueche.vercel.app/titanium-board.webp</g:image_link>
+      <g:description>100 % medizinisches Grade-1 Reintitan-Schneidebrett-Set (XL 39 × 28 cm + M 34 × 23 cm). Frei von Mikroplastik, porenfrei antibakteriell, klingenschonend und spülmaschinenfest.</g:description>
+      <g:link>https://aeropure-kueche-de.vercel.app/produkt-titaniumcook-pro.html</g:link>
+      <g:image_link>https://aeropure-kueche-de.vercel.app/titanium-board.webp</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>319.00 EUR</g:price>
