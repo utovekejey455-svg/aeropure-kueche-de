@@ -3,7 +3,28 @@
   <channel>
     <title>AeroPure Küchentechnik GmbH – Google Merchant Center Feed Deutschland</title>
     <link>https://aeropure-kueche-de.vercel.app</link>
-    <description>Offizieller Produktfeed für Google Merchant Center Deutschland (EUR, inkl. 19% MwSt., kostenloser DHL-Versand)</description>
+    <description>Offizieller Produktfeed für Google Merchant Center Deutschland (7 Produkte, EUR, inkl. 19% MwSt., kostenloser DHL-Versand)</description>
+    <item>
+      <g:id>AP-DE-TS1500</g:id>
+      <g:title>AeroPure TSUNAMI Collection 15-teiliges 67-Lagen VG10 Damast-Messerblock-Set</g:title>
+      <g:description>15-teiliges Meister-Damastmesserset aus 67-lagigem japanischem VG10-Stahl (60-62 HRC) mit handgefertigten Griffen aus stabilisiertem Ahorn-Wurzelholz und Ozean-Epoxidharz inklusive massivem Akazienholz-Block und Wetzstahl.</g:description>
+      <g:link>https://aeropure-kueche-de.vercel.app/produkt-tsunami-damast.html</g:link>
+      <g:image_link>https://aeropure-kueche-de.vercel.app/tsunami-main.jpg</g:image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/tsunami-set.jpg</g:additional_image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/tsunami-action.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>489.00 EUR</g:price>
+      <g:brand>AeroPure TSUNAMI Collection</g:brand>
+      <g:gtin>4260789120045</g:gtin>
+      <g:mpn>AP-DE-TS1500</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Kitchen Knives</g:google_product_category>
+      <g:shipping>
+        <g:country>DE</g:country>
+        <g:service>DHL Paket Standard</g:service>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+    </item>
     <item>
       <g:id>AP-DE-RO500</g:id>
       <g:title>AeroPure AquaPro 500 Auftisch-Umkehrosmose-Wasserfilter &amp; Heißwasserspender</g:title>
@@ -22,10 +43,68 @@
         <g:country>DE</g:country>
         <g:service>DHL Paket Standard</g:service>
         <g:price>0.00 EUR</g:price>
-        <g:min_handling_time>1</g:min_handling_time>
-        <g:max_handling_time>2</g:max_handling_time>
-        <g:min_transit_time>2</g:min_transit_time>
-        <g:max_transit_time>4</g:max_transit_time>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>AP-DE-CB500</g:id>
+      <g:title>AeroPure Cobalt-Royal 5-teiliges Damast-Kochmesserset inkl. Schwarzer Leder-Rolltasche</g:title>
+      <g:description>5-teiliges Damaszener-Meisterset mit markanter Torsions-Maserung, ergonomischen Griffen aus saphirblau stabilisiertem Edelholz und Olivenholz-Kropf sowie schwarzer Wildleder-Rolltasche.</g:description>
+      <g:link>https://aeropure-kueche-de.vercel.app/produkt-cobalt-damast.html</g:link>
+      <g:image_link>https://aeropure-kueche-de.vercel.app/cobalt-main.webp</g:image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/cobalt-roll.webp</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>379.00 EUR</g:price>
+      <g:brand>AeroPure Manufaktur</g:brand>
+      <g:gtin>4260789120069</g:gtin>
+      <g:mpn>AP-DE-CB500</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Kitchen Knives</g:google_product_category>
+      <g:shipping>
+        <g:country>DE</g:country>
+        <g:service>DHL Paket Standard</g:service>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>AP-DE-CF500</g:id>
+      <g:title>AeroPure Crimson-Forge 5-teiliges Handgeschmiedetes Damastmesser-Set inkl. Echtleder-Rolltasche</g:title>
+      <g:description>5-teiliges handgeschmiedetes Damaszener-Kochmesserset (256 Lagen) mit ergonomischen Griffen aus dunklem Palisander- und Purpurholz, Messing-Mosaikpins sowie handgenähter Sattelleder-Rolltasche.</g:description>
+      <g:link>https://aeropure-kueche-de.vercel.app/produkt-crimson-damast.html</g:link>
+      <g:image_link>https://aeropure-kueche-de.vercel.app/crimson-main.webp</g:image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/crimson-steak.webp</g:additional_image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/crimson-board.webp</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>369.00 EUR</g:price>
+      <g:brand>AeroPure Manufaktur</g:brand>
+      <g:gtin>4260789120052</g:gtin>
+      <g:mpn>AP-DE-CF500</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Kitchen Knives</g:google_product_category>
+      <g:shipping>
+        <g:country>DE</g:country>
+        <g:service>DHL Paket Standard</g:service>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>AP-DE-EO500</g:id>
+      <g:title>AeroPure Emerald-Obsidian 5-teiliges Black-Titanium Kochmesserset (Olivenholz &amp; Smaragd-Harz)</g:title>
+      <g:description>5-teiliges Design-Kochmesserset mit mattschwarzer Antihaft-Obsidian-Titanbeschichtung und handgefertigten Griffen aus mediterranem Olivenholz und smaragdgrünem Epoxidharz.</g:description>
+      <g:link>https://aeropure-kueche-de.vercel.app/produkt-emerald-obsidian.html</g:link>
+      <g:image_link>https://aeropure-kueche-de.vercel.app/emerald-main.webp</g:image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/emerald-chef.webp</g:additional_image_link>
+      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/emerald-santoku.webp</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>339.00 EUR</g:price>
+      <g:brand>AeroPure Manufaktur</g:brand>
+      <g:gtin>4260789120076</g:gtin>
+      <g:mpn>AP-DE-EO500</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Kitchen Knives</g:google_product_category>
+      <g:shipping>
+        <g:country>DE</g:country>
+        <g:service>DHL Paket Standard</g:service>
+        <g:price>0.00 EUR</g:price>
       </g:shipping>
     </item>
     <item>
@@ -35,8 +114,6 @@
       <g:link>https://aeropure-kueche-de.vercel.app/produkt-messerblock-pro.html</g:link>
       <g:image_link>https://aeropure-kueche-de.vercel.app/knife-kitchen.webp</g:image_link>
       <g:additional_image_link>https://aeropure-kueche-de.vercel.app/knife-studio.webp</g:additional_image_link>
-      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/knife-lifestyle.webp</g:additional_image_link>
-      <g:additional_image_link>https://aeropure-kueche-de.vercel.app/knife-empty.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>329.00 EUR</g:price>
@@ -48,10 +125,6 @@
         <g:country>DE</g:country>
         <g:service>DHL Paket Standard</g:service>
         <g:price>0.00 EUR</g:price>
-        <g:min_handling_time>1</g:min_handling_time>
-        <g:max_handling_time>2</g:max_handling_time>
-        <g:min_transit_time>2</g:min_transit_time>
-        <g:max_transit_time>4</g:max_transit_time>
       </g:shipping>
     </item>
     <item>
@@ -71,12 +144,7 @@
         <g:country>DE</g:country>
         <g:service>DHL Paket Standard</g:service>
         <g:price>0.00 EUR</g:price>
-        <g:min_handling_time>1</g:min_handling_time>
-        <g:max_handling_time>2</g:max_handling_time>
-        <g:min_transit_time>2</g:min_transit_time>
-        <g:max_transit_time>4</g:max_transit_time>
       </g:shipping>
     </item>
   </channel>
 </rss>
-
