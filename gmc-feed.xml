@@ -1,12 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
   <channel>
-    <title>AeroPure Küchentechnik GmbH – Google Merchant Center Feed Deutschland</title>
+    <title>PureWerk Küchentechnik GmbH – Google Merchant Center Feed Deutschland</title>
     <link>https://purewerk.shop</link>
-    <description>Offizieller Produktfeed für Google Merchant Center Deutschland (7 Produkte, EUR, inkl. 19% MwSt., kostenloser DHL-Versand)</description>
+    <description>Offizieller Produktfeed für Google Merchant Center Deutschland (17 Produkte, EUR, inkl. 19% MwSt., kostenloser Versand)</description>
+    <item>
+      <g:id>PW-DE-WK540</g:id>
+      <g:title>PureWerk Vinothek Pro 150 Kompressor-Wein- &amp; Getränkekühlschrank mit Buchenholzauszügen</g:title>
+      <g:description>Der PureWerk Vinothek Pro 150 Getränke- und Weinkühlschrank bietet präzise elektronische Temperaturregelung (2 °C bis 16 °C), vibrationsarme Direktkompressor-Technik und 5 ausziehbare Massiv-Buchenholzregale hinter einer UV-Schutzglastür.</g:description>
+      <g:link>https://purewerk.shop/produkt-weinkuehlschrank.html</g:link>
+      <g:image_link>https://purewerk.shop/wine-cooler.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>549.00 EUR</g:price>
+      <g:brand>PureWerk Küchentechnik</g:brand>
+      <g:gtin>4260789120083</g:gtin>
+      <g:mpn>PW-DE-WK540</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Wine Fridges</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>PW-DE-WM490</g:id>
+      <g:title>PureWerk WashMaster 800 8,5 kg Toplader-Vollwaschmaschine mit Edelstahl-Schontrommel</g:title>
+      <g:description>Rückenschonende 8,5 kg Toplader-Vollwaschmaschine mit 12 Waschprogrammen, Schnellwäsche-Modus, Mengenautomatik und massiver Edelstahl-Schontrommel.</g:description>
+      <g:link>https://purewerk.shop/produkt-waschmaschine.html</g:link>
+      <g:image_link>https://purewerk.shop/washer-top.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>499.00 EUR</g:price>
+      <g:brand>PureWerk Hausgeräte</g:brand>
+      <g:gtin>4260789120106</g:gtin>
+      <g:mpn>PW-DE-WM490</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Household Appliances &gt; Laundry Appliances &gt; Washing Machines</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
     <item>
       <g:id>AP-DE-TS1500</g:id>
-      <g:title>AeroPure TSUNAMI Collection 15-teiliges 67-Lagen VG10 Damast-Messerblock-Set</g:title>
+      <g:title>PureWerk TSUNAMI Collection 15-teiliges 67-Lagen VG10 Damast-Messerblock-Set</g:title>
       <g:description>15-teiliges Meister-Damastmesserset aus 67-lagigem japanischem VG10-Stahl (60-62 HRC) mit handgefertigten Griffen aus stabilisiertem Ahorn-Wurzelholz und Ozean-Epoxidharz inklusive massivem Akazienholz-Block und Wetzstahl.</g:description>
       <g:link>https://purewerk.shop/produkt-tsunami-damast.html</g:link>
       <g:image_link>https://purewerk.shop/tsunami-main.jpg</g:image_link>
@@ -15,19 +45,47 @@
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>489.00 EUR</g:price>
-      <g:brand>AeroPure TSUNAMI Collection</g:brand>
+      <g:brand>PureWerk TSUNAMI Collection</g:brand>
       <g:gtin>4260789120045</g:gtin>
       <g:mpn>AP-DE-TS1500</g:mpn>
       <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Kitchen Knives</g:google_product_category>
-      <g:shipping>
-        <g:country>DE</g:country>
-        <g:service>DHL Paket Standard</g:service>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>PW-DE-WT470</g:id>
+      <g:title>PureWerk DryMaster 800 8,0 kg Kondens-Wäschetrockner mit Feuchtigkeitssensor &amp; Knitterschutz</g:title>
+      <g:description>8,0 kg Frontlader-Wäschetrockner mit elektronischem Auto-Dry-Restfeuchtesensor, 4 Temperaturstufen und automatischem Knitterschutz-Nachlauf.</g:description>
+      <g:link>https://purewerk.shop/produkt-waeschetrockner.html</g:link>
+      <g:image_link>https://purewerk.shop/dryer-front.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>479.00 EUR</g:price>
+      <g:brand>PureWerk Hausgeräte</g:brand>
+      <g:gtin>4260789120113</g:gtin>
+      <g:mpn>PW-DE-WT470</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Household Appliances &gt; Laundry Appliances &gt; Clothes Dryers</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>PW-DE-GS460</g:id>
+      <g:title>PureWerk AquaClean 60 Unterbau-Geschirrspüler mit 65°C Hygiene-Spülprogramm &amp; Heißlufttrocknung</g:title>
+      <g:description>Leistungsstarker 60 cm Unterbau-Geschirrspüler für 12 Maßgedecke mit thermischem 65 °C Intensiv-Programm, zuschaltbarer Heißlufttrocknung und AquaStop-Sicherheitsschlauch.</g:description>
+      <g:link>https://purewerk.shop/produkt-geschirrspueler.html</g:link>
+      <g:image_link>https://purewerk.shop/dishwasher-main.jpg</g:image_link>
+      <g:additional_image_link>https://purewerk.shop/dishwasher-cream.jpg</g:additional_image_link>
+      <g:additional_image_link>https://purewerk.shop/dishwasher-built.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>469.00 EUR</g:price>
+      <g:brand>PureWerk / Hotpoint Pro Series</g:brand>
+      <g:gtin>4260789120090</g:gtin>
+      <g:mpn>PW-DE-GS460</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Dishwashers</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
     </item>
     <item>
       <g:id>AP-DE-RO500</g:id>
-      <g:title>AeroPure AquaPro 500 Auftisch-Umkehrosmose-Wasserfilter &amp; Heißwasserspender</g:title>
+      <g:title>PureWerk AquaPro 500 Auftisch-Umkehrosmose-Wasserfilter &amp; Heißwasserspender</g:title>
       <g:description>5-stufiges Umkehrosmose-Tischgerät mit 0,0001 μm RO-Membran, UV-C-Sterilisation und 3-Sekunden-Sofortheißwasserspender. Steckerfertig ohne Festwasseranschluss.</g:description>
       <g:link>https://purewerk.shop/produkt-aquapure-ro.html</g:link>
       <g:image_link>https://purewerk.shop/aqua-front.webp</g:image_link>
@@ -35,19 +93,15 @@
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>399.00 EUR</g:price>
-      <g:brand>AeroPure Küchentechnik</g:brand>
+      <g:brand>PureWerk Küchentechnik</g:brand>
       <g:gtin>4260789120014</g:gtin>
       <g:mpn>AP-DE-RO500</g:mpn>
       <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Water Coolers &amp; Dispensers</g:google_product_category>
-      <g:shipping>
-        <g:country>DE</g:country>
-        <g:service>DHL Paket Standard</g:service>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
     </item>
     <item>
       <g:id>AP-DE-CB500</g:id>
-      <g:title>AeroPure Cobalt-Royal 5-teiliges Damast-Kochmesserset inkl. Schwarzer Leder-Rolltasche</g:title>
+      <g:title>PureWerk Cobalt-Royal 5-teiliges Damast-Kochmesserset inkl. Schwarzer Leder-Rolltasche</g:title>
       <g:description>5-teiliges Damaszener-Meisterset mit markanter Torsions-Maserung, ergonomischen Griffen aus saphirblau stabilisiertem Edelholz und Olivenholz-Kropf sowie schwarzer Wildleder-Rolltasche.</g:description>
       <g:link>https://purewerk.shop/produkt-cobalt-damast.html</g:link>
       <g:image_link>https://purewerk.shop/cobalt-main.webp</g:image_link>
@@ -55,19 +109,15 @@
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>379.00 EUR</g:price>
-      <g:brand>AeroPure Manufaktur</g:brand>
+      <g:brand>PureWerk Manufaktur</g:brand>
       <g:gtin>4260789120069</g:gtin>
       <g:mpn>AP-DE-CB500</g:mpn>
       <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Kitchen Knives</g:google_product_category>
-      <g:shipping>
-        <g:country>DE</g:country>
-        <g:service>DHL Paket Standard</g:service>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
     </item>
     <item>
       <g:id>AP-DE-CF500</g:id>
-      <g:title>AeroPure Crimson-Forge 5-teiliges Handgeschmiedetes Damastmesser-Set inkl. Echtleder-Rolltasche</g:title>
+      <g:title>PureWerk Crimson-Forge 5-teiliges Handgeschmiedetes Damastmesser-Set inkl. Echtleder-Rolltasche</g:title>
       <g:description>5-teiliges handgeschmiedetes Damaszener-Kochmesserset (256 Lagen) mit ergonomischen Griffen aus dunklem Palisander- und Purpurholz, Messing-Mosaikpins sowie handgenähter Sattelleder-Rolltasche.</g:description>
       <g:link>https://purewerk.shop/produkt-crimson-damast.html</g:link>
       <g:image_link>https://purewerk.shop/crimson-main.webp</g:image_link>
@@ -76,19 +126,15 @@
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>369.00 EUR</g:price>
-      <g:brand>AeroPure Manufaktur</g:brand>
+      <g:brand>PureWerk Manufaktur</g:brand>
       <g:gtin>4260789120052</g:gtin>
       <g:mpn>AP-DE-CF500</g:mpn>
       <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Kitchen Knives</g:google_product_category>
-      <g:shipping>
-        <g:country>DE</g:country>
-        <g:service>DHL Paket Standard</g:service>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
     </item>
     <item>
       <g:id>AP-DE-EO500</g:id>
-      <g:title>AeroPure Emerald-Obsidian 5-teiliges Black-Titanium Kochmesserset (Olivenholz &amp; Smaragd-Harz)</g:title>
+      <g:title>PureWerk Emerald-Obsidian 5-teiliges Black-Titanium Kochmesserset (Olivenholz &amp; Smaragd-Harz)</g:title>
       <g:description>5-teiliges Design-Kochmesserset mit mattschwarzer Antihaft-Obsidian-Titanbeschichtung und handgefertigten Griffen aus mediterranem Olivenholz und smaragdgrünem Epoxidharz.</g:description>
       <g:link>https://purewerk.shop/produkt-emerald-obsidian.html</g:link>
       <g:image_link>https://purewerk.shop/emerald-main.webp</g:image_link>
@@ -97,19 +143,15 @@
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>339.00 EUR</g:price>
-      <g:brand>AeroPure Manufaktur</g:brand>
+      <g:brand>PureWerk Manufaktur</g:brand>
       <g:gtin>4260789120076</g:gtin>
       <g:mpn>AP-DE-EO500</g:mpn>
       <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Kitchen Knives</g:google_product_category>
-      <g:shipping>
-        <g:country>DE</g:country>
-        <g:service>DHL Paket Standard</g:service>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
     </item>
     <item>
       <g:id>AP-DE-MB700</g:id>
-      <g:title>AeroPure Solingen-Edition 7-teiliges Edelstahl-Messerblock-Set inkl. Schneidebrett</g:title>
+      <g:title>PureWerk Solingen-Edition 7-teiliges Edelstahl-Messerblock-Set inkl. Schneidebrett</g:title>
       <g:description>7-teiliges Profi-Messerset aus geschmiedetem deutschem Klingenstahl (X50CrMoV15) mit herausnehmbarem Lamelleneinsatz für hygienische Reinigung, Küchenschere und Schneidebrett.</g:description>
       <g:link>https://purewerk.shop/produkt-messerblock-pro.html</g:link>
       <g:image_link>https://purewerk.shop/knife-kitchen.webp</g:image_link>
@@ -117,15 +159,11 @@
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>329.00 EUR</g:price>
-      <g:brand>AeroPure / GEFU Design Edition</g:brand>
+      <g:brand>PureWerk / GEFU Design Edition</g:brand>
       <g:gtin>4260789120021</g:gtin>
       <g:mpn>AP-DE-MB700</g:mpn>
       <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Kitchen Knives</g:google_product_category>
-      <g:shipping>
-        <g:country>DE</g:country>
-        <g:service>DHL Paket Standard</g:service>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
     </item>
     <item>
       <g:id>AP-DE-TC300</g:id>
@@ -140,11 +178,100 @@
       <g:gtin>4260789120038</g:gtin>
       <g:mpn>AP-DE-TC300</g:mpn>
       <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Tools &amp; Utensils &gt; Cutting Boards</g:google_product_category>
-      <g:shipping>
-        <g:country>DE</g:country>
-        <g:service>DHL Paket Standard</g:service>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>PW-DE-KB179</g:id>
+      <g:title>PureWerk CrispBake 1400 Edelstahl-Kompaktbackofen &amp; Quarz-Grill mit 230°C Ober-/Unterhitze</g:title>
+      <g:description>Schnellaufheizender Edelstahl-Kompaktbackofen bis 230 °C ohne Vorheizzeit. Mit 30-Minuten-Timer, Dauerbetrieb-Stellung, Grillrost und Aluminium-Backblech.</g:description>
+      <g:link>https://purewerk.shop/produkt-kompaktbackofen.html</g:link>
+      <g:image_link>https://purewerk.shop/mini-oven.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>179.00 EUR</g:price>
+      <g:brand>PureWerk / Oster Pro Series</g:brand>
+      <g:gtin>4260789120175</g:gtin>
+      <g:mpn>PW-DE-KB179</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Toaster Ovens</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>PW-DE-SG159</g:id>
+      <g:title>PureWerk Stay-or-Go 6,0 Liter Keramik-Schongarer &amp; Slow Cooker mit Clip-Tight Transportdeckel</g:title>
+      <g:description>6,0 Liter Keramik-Schongarer mit 3 Temperaturstufen (High, Low, Warm) und auslaufsicher verriegelbarem Clip-Tight Glasdeckel.</g:description>
+      <g:link>https://purewerk.shop/produkt-schongarer-pro.html</g:link>
+      <g:image_link>https://purewerk.shop/slowcooker-black.jpg</g:image_link>
+      <g:additional_image_link>https://purewerk.shop/slowcooker-silver.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>159.00 EUR</g:price>
+      <g:brand>PureWerk / Hamilton Beach Stay or Go</g:brand>
+      <g:gtin>4260789120168</g:gtin>
+      <g:mpn>PW-DE-SG159</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Slow Cookers</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>PW-DE-KA149</g:id>
+      <g:title>KitchenAid Artisan Edelstahl-Kaffee- &amp; Gewürzmühle mit One-Touch-Impulssteuerung</g:title>
+      <g:description>Schweres gebürstetes Edelstahl-Gehäuse mit hochfestem Edelstahl-Mahlmesser und herausnehmbarem Edelstahl-Mahlbehälter für bis zu 12 Tassen frisch gemahlenen Kaffee.</g:description>
+      <g:link>https://purewerk.shop/produkt-edelstahl-kaffeemuehle.html</g:link>
+      <g:image_link>https://purewerk.shop/grinder-steel.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>149.00 EUR</g:price>
+      <g:brand>KitchenAid / PureWerk Edition</g:brand>
+      <g:gtin>4260789120144</g:gtin>
+      <g:mpn>PW-DE-KA149</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Coffee Grinders</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>PW-DE-KM139</g:id>
+      <g:title>PureWerk BaristaGrind Pro Elektrische Präzisions-Kaffeemühle mit Tassen-Dosierung</g:title>
+      <g:description>5 einstellbare Mahlgrade von feinem Siebträger-Espresso bis French Press, stufenloser Tassenschieber (4–41 Portionen) und herausnehmbare Edelstahl-Mahlkammer.</g:description>
+      <g:link>https://purewerk.shop/produkt-kaffeemuehle-dosierer.html</g:link>
+      <g:image_link>https://purewerk.shop/grinder-pro.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>139.00 EUR</g:price>
+      <g:brand>PureWerk Barista Series</g:brand>
+      <g:gtin>4260789120137</g:gtin>
+      <g:mpn>PW-DE-KM139</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Coffee Grinders</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>PW-DE-HM119</g:id>
+      <g:title>PureWerk EasyStore Pro 6-Stufen Profi-Handmixer mit Snap-On Aufbewahrungsbox &amp; Bowl-Rest</g:title>
+      <g:description>350W Profi-Handmixer mit 6 Geschwindigkeiten, QuickBurst-Taste, Edelstahl-Rührbesen &amp; Knethaken sowie Snap-On Aufbewahrungscase.</g:description>
+      <g:link>https://purewerk.shop/produkt-handmixer-pro.html</g:link>
+      <g:image_link>https://purewerk.shop/mixer-black.jpg</g:image_link>
+      <g:additional_image_link>https://purewerk.shop/mixer-blue.jpg</g:additional_image_link>
+      <g:additional_image_link>https://purewerk.shop/mixer-green.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>119.00 EUR</g:price>
+      <g:brand>PureWerk / Hamilton Beach Edition</g:brand>
+      <g:gtin>4260789120120</g:gtin>
+      <g:mpn>PW-DE-HM119</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Food Mixers &amp; Blenders</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>PW-DE-MZ115</g:id>
+      <g:title>PureWerk SpeedChop 700 Kompakt-Multizerkleinerer mit Öl-Dispenser &amp; Edelstahl-Kreuzklinge</g:title>
+      <g:description>Sekundenschnelles Zerkleinern von Gemüse, Kräutern, Nüssen &amp; Zwiebeln per Pulse-Taste. Mit integriertem Öl-Emulgierdeckel für frisches Pesto und Dressings.</g:description>
+      <g:link>https://purewerk.shop/produkt-multizerkleinerer.html</g:link>
+      <g:image_link>https://purewerk.shop/chopper-pro.jpg</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>115.00 EUR</g:price>
+      <g:brand>PureWerk / Hamilton Beach Edition</g:brand>
+      <g:gtin>4260789120151</g:gtin>
+      <g:mpn>PW-DE-MZ115</g:mpn>
+      <g:google_product_category>Home &amp; Garden &gt; Kitchen &amp; Dining &gt; Kitchen Appliances &gt; Food Processors</g:google_product_category>
+      <g:shipping><g:country>DE</g:country><g:service>DHL Standard</g:service><g:price>0.00 EUR</g:price></g:shipping>
     </item>
   </channel>
 </rss>
