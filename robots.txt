@@ -5,4 +5,4 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
-Sitemap: https://aeropure-kueche.vercel.app/sitemap.xml
+Sitemap: https://purewerk.shop/sitemap.xml
