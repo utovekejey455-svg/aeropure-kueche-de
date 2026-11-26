@@ -1,99 +1,133 @@
 const PRODUCTS = {
-  "aquapure-ro-500": {
-    id: "aquapure-ro-500",
-    sku: "AP-DE-RO500",
-    gtin: "4260789120014",
-    brand: "AeroPure Küchentechnik",
-    title: "AeroPure AquaPro 500™ Auftisch-Umkehrosmose-Wasserfilter & Heißwasserspender",
-    shortTitle: "AeroPure AquaPro 500™ RO-Wasserfilter",
-    price: 399.00,
+  "purewerk-weinkuehlschrank": {
+    id: "purewerk-weinkuehlschrank",
+    sku: "PW-DE-WK540",
+    gtin: "4260789120083",
+    brand: "PureWerk Küchentechnik",
+    title: "PureWerk Vinothek Pro 150™ Kompressor-Wein- & Getränkekühlschrank mit Buchenholzauszügen",
+    shortTitle: "PureWerk Vinothek Pro 150™ Weinkühlschrank",
+    price: 549.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
-    image: "/aqua-front.webp",
-    images: ["/aqua-front.webp", "/aqua-angle.webp"],
-    url: "/produkt-aquapure-ro.html",
-    description: "5-stufiges Umkehrosmose-Tischgerät mit UV-C-Entkeimung und 3-Sekunden-Sofortheißwasser. Keine Festwasserinstallation oder Bohrung erforderlich."
+    image: "/wine-cooler.jpg",
+    url: "/produkt-weinkuehlschrank.html"
+  },
+  "purewerk-waschmaschine": {
+    id: "purewerk-waschmaschine",
+    sku: "PW-DE-WM490",
+    gtin: "4260789120106",
+    brand: "PureWerk Hausgeräte",
+    title: "PureWerk WashMaster 800™ 8,5 kg Toplader-Vollwaschmaschine mit Edelstahl-Schontrommel",
+    shortTitle: "PureWerk WashMaster 800™ Waschmaschine",
+    price: 499.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/washer-top.jpg",
+    url: "/produkt-waschmaschine.html"
   },
   "tsunami-damast-15": {
     id: "tsunami-damast-15",
     sku: "AP-DE-TS1500",
     gtin: "4260789120045",
-    brand: "AeroPure TSUNAMI Collection",
-    title: "AeroPure TSUNAMI™ Collection 15-teiliges 67-Lagen VG10 Damast-Messerblock-Set",
-    shortTitle: "AeroPure TSUNAMI™ 15-tlg. VG10 Damast-Set",
+    brand: "PureWerk TSUNAMI Collection",
+    title: "PureWerk TSUNAMI™ Collection 15-teiliges 67-Lagen VG10 Damast-Messerblock-Set",
+    shortTitle: "PureWerk TSUNAMI™ 15-tlg. VG10 Damast-Set",
     price: 489.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
     image: "/tsunami-main.jpg",
-    images: ["/tsunami-main.jpg", "/tsunami-set.jpg", "/tsunami-action.jpg"],
-    url: "/produkt-tsunami-damast.html",
-    description: "15-teiliges Meister-Damastmesserset aus 67-lagigem VG10-Stahl (60–62 HRC) mit stabilisiertem Wurzelholz & Ozean-Epoxidharz inkl. Akazienholz-Block."
+    url: "/produkt-tsunami-damast.html"
+  },
+  "purewerk-waeschetrockner": {
+    id: "purewerk-waeschetrockner",
+    sku: "PW-DE-WT470",
+    gtin: "4260789120113",
+    brand: "PureWerk Hausgeräte",
+    title: "PureWerk DryMaster 800™ 8,0 kg Kondens-Wäschetrockner mit Feuchtigkeitssensor & Knitterschutz",
+    shortTitle: "PureWerk DryMaster 800™ Wäschetrockner",
+    price: 479.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/dryer-front.jpg",
+    url: "/produkt-waeschetrockner.html"
+  },
+  "purewerk-geschirrspueler": {
+    id: "purewerk-geschirrspueler",
+    sku: "PW-DE-GS460",
+    gtin: "4260789120090",
+    brand: "PureWerk / Hotpoint Pro Series",
+    title: "PureWerk AquaClean 60™ Unterbau-Geschirrspüler mit 65°C Hygiene-Spülprogramm & Heißlufttrocknung",
+    shortTitle: "PureWerk AquaClean 60™ Geschirrspüler",
+    price: 469.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/dishwasher-main.jpg",
+    url: "/produkt-geschirrspueler.html"
+  },
+  "aquapure-ro-500": {
+    id: "aquapure-ro-500",
+    sku: "AP-DE-RO500",
+    gtin: "4260789120014",
+    brand: "PureWerk Küchentechnik",
+    title: "PureWerk AquaPro 500™ Auftisch-Umkehrosmose-Wasserfilter & Heißwasserspender",
+    shortTitle: "PureWerk AquaPro 500™ RO-Wasserfilter",
+    price: 399.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/aqua-front.webp",
+    url: "/produkt-aquapure-ro.html"
   },
   "cobalt-damast-5": {
     id: "cobalt-damast-5",
     sku: "AP-DE-CB500",
     gtin: "4260789120069",
-    brand: "AeroPure Manufaktur",
-    title: "AeroPure Cobalt-Royal™ 5-teiliges Damast-Kochmesserset inkl. Schwarzer Leder-Rolltasche",
-    shortTitle: "AeroPure Cobalt-Royal™ 5-tlg. Damast-Set",
+    brand: "PureWerk Manufaktur",
+    title: "PureWerk Cobalt-Royal™ 5-teiliges Damast-Kochmesserset inkl. Schwarzer Leder-Rolltasche",
+    shortTitle: "PureWerk Cobalt-Royal™ 5-tlg. Damast-Set",
     price: 379.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
     image: "/cobalt-main.webp",
-    images: ["/cobalt-main.webp", "/cobalt-roll.webp"],
-    url: "/produkt-cobalt-damast.html",
-    description: "5-teiliges Torsions-Damast-Kochmesserset mit saphirblau stabilisiertem Edelholz, Olivenholz-Kropf und schwarzer Nubuk-Echtleder-Rolltasche."
+    url: "/produkt-cobalt-damast.html"
   },
   "crimson-damast-5": {
     id: "crimson-damast-5",
     sku: "AP-DE-CF500",
     gtin: "4260789120052",
-    brand: "AeroPure Manufaktur",
-    title: "AeroPure Crimson-Forge™ 5-teiliges Handgeschmiedetes Damastmesser-Set inkl. Echtleder-Rolltasche",
-    shortTitle: "AeroPure Crimson-Forge™ 5-tlg. Damast-Set",
+    brand: "PureWerk Manufaktur",
+    title: "PureWerk Crimson-Forge™ 5-teiliges Handgeschmiedetes Damastmesser-Set inkl. Echtleder-Rolltasche",
+    shortTitle: "PureWerk Crimson-Forge™ 5-tlg. Damast-Set",
     price: 369.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
     image: "/crimson-main.webp",
-    images: ["/crimson-main.webp", "/crimson-steak.webp", "/crimson-board.webp", "/crimson-roll.webp", "/crimson-dims.webp"],
-    url: "/produkt-crimson-damast.html",
-    description: "5-teiliges handgeschmiedetes 256-Lagen Damastmesser-Set mit Palisander- & Purpurholzgriffen, Mosaikpin und brauner Sattelleder-Rolltasche."
+    url: "/produkt-crimson-damast.html"
   },
   "emerald-obsidian-5": {
     id: "emerald-obsidian-5",
     sku: "AP-DE-EO500",
     gtin: "4260789120076",
-    brand: "AeroPure Manufaktur",
-    title: "AeroPure Emerald-Obsidian™ 5-teiliges Black-Titanium Kochmesserset (Olivenholz & Smaragd-Harz)",
-    shortTitle: "AeroPure Emerald-Obsidian™ 5-tlg. Messerset",
+    brand: "PureWerk Manufaktur",
+    title: "PureWerk Emerald-Obsidian™ 5-teiliges Black-Titanium Kochmesserset (Olivenholz & Smaragd-Harz)",
+    shortTitle: "PureWerk Emerald-Obsidian™ 5-tlg. Messerset",
     price: 339.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
     image: "/emerald-main.webp",
-    images: ["/emerald-main.webp", "/emerald-chef.webp", "/emerald-santoku.webp", "/emerald-cleaver.webp"],
-    url: "/produkt-emerald-obsidian.html",
-    description: "5-teiliges Profi-Kochmesserset mit mattschwarzer Antihaft-Obsidian-Titanbeschichtung und Griffen aus mediterranem Olivenholz & Smaragd-Epoxidharz."
+    url: "/produkt-emerald-obsidian.html"
   },
   "gefu-messerblock-pro": {
     id: "gefu-messerblock-pro",
     sku: "AP-DE-MB700",
     gtin: "4260789120021",
-    brand: "AeroPure / GEFU Design Edition",
-    title: "AeroPure Solingen-Edition 7-teiliges Edelstahl-Messerblock-Set inkl. Schneidebrett",
-    shortTitle: "AeroPure 7-tlg. Profi-Messerblock-Set",
+    brand: "PureWerk / GEFU Design Edition",
+    title: "PureWerk Solingen-Edition 7-teiliges Edelstahl-Messerblock-Set inkl. Schneidebrett",
+    shortTitle: "PureWerk 7-tlg. Profi-Messerblock-Set",
     price: 329.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
     image: "/knife-kitchen.webp",
-    images: ["/knife-kitchen.webp", "/knife-studio.webp", "/knife-lifestyle.webp", "/knife-empty.webp"],
-    url: "/produkt-messerblock-pro.html",
-    description: "7-teiliges Profi-Messerset aus geschmiedetem deutschem Klingenstahl (X50CrMoV15) mit herausnehmbarem Lamelleneinsatz, Küchenschere und Schneidebrett."
+    url: "/produkt-messerblock-pro.html"
   },
   "titaniumcook-pro-duo": {
     id: "titaniumcook-pro-duo",
@@ -105,11 +139,86 @@ const PRODUCTS = {
     price: 319.00,
     currency: "EUR",
     availability: "Auf Lager",
-    deliveryTime: "2–4 Werktage (DHL Paket Deutschland)",
     image: "/titanium-board.webp",
-    images: ["/titanium-board.webp"],
-    url: "/produkt-titaniumcook-pro.html",
-    description: "100 % medizinisches Grade-1 Reintitan-Schneidebrett-Set (XL 39 × 28 cm + M 34 × 23 cm). Frei von Mikroplastik, porenfrei antibakteriell und spülmaschinenfest."
+    url: "/produkt-titaniumcook-pro.html"
+  },
+  "purewerk-kompaktbackofen": {
+    id: "purewerk-kompaktbackofen",
+    sku: "PW-DE-KB179",
+    gtin: "4260789120175",
+    brand: "PureWerk / Oster Pro Series",
+    title: "PureWerk CrispBake 1400™ Edelstahl-Kompaktbackofen & Quarz-Grill mit 230°C Ober-/Unterhitze",
+    shortTitle: "PureWerk CrispBake 1400™ Kompaktbackofen",
+    price: 179.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/mini-oven.jpg",
+    url: "/produkt-kompaktbackofen.html"
+  },
+  "purewerk-schongarer-pro": {
+    id: "purewerk-schongarer-pro",
+    sku: "PW-DE-SG159",
+    gtin: "4260789120168",
+    brand: "PureWerk / Hamilton Beach Stay or Go",
+    title: "PureWerk Stay-or-Go™ 6,0 Liter Keramik-Schongarer & Slow Cooker mit Clip-Tight™ Transportdeckel",
+    shortTitle: "PureWerk Stay-or-Go™ 6,0L Schongarer",
+    price: 159.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/slowcooker-black.jpg",
+    url: "/produkt-schongarer-pro.html"
+  },
+  "purewerk-edelstahl-kaffeemuehle": {
+    id: "purewerk-edelstahl-kaffeemuehle",
+    sku: "PW-DE-KA149",
+    gtin: "4260789120144",
+    brand: "KitchenAid / PureWerk Edition",
+    title: "KitchenAid Artisan Edelstahl-Kaffee- & Gewürzmühle mit One-Touch-Impulssteuerung",
+    shortTitle: "KitchenAid Artisan Edelstahl-Kaffeemühle",
+    price: 149.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/grinder-steel.jpg",
+    url: "/produkt-edelstahl-kaffeemuehle.html"
+  },
+  "purewerk-kaffeemuehle-dosierer": {
+    id: "purewerk-kaffeemuehle-dosierer",
+    sku: "PW-DE-KM139",
+    gtin: "4260789120137",
+    brand: "PureWerk Barista Series",
+    title: "PureWerk BaristaGrind Pro™ Elektrische Präzisions-Kaffeemühle mit Tassen-Dosierung",
+    shortTitle: "PureWerk BaristaGrind Pro™ Kaffeemühle",
+    price: 139.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/grinder-pro.jpg",
+    url: "/produkt-kaffeemuehle-dosierer.html"
+  },
+  "purewerk-handmixer-pro": {
+    id: "purewerk-handmixer-pro",
+    sku: "PW-DE-HM119",
+    gtin: "4260789120120",
+    brand: "PureWerk / Hamilton Beach Edition",
+    title: "PureWerk EasyStore Pro™ 6-Stufen Profi-Handmixer mit Snap-On Aufbewahrungsbox",
+    shortTitle: "PureWerk EasyStore Pro™ 6-Stufen Handmixer",
+    price: 119.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/mixer-black.jpg",
+    url: "/produkt-handmixer-pro.html"
+  },
+  "purewerk-multizerkleinerer": {
+    id: "purewerk-multizerkleinerer",
+    sku: "PW-DE-MZ115",
+    gtin: "4260789120151",
+    brand: "PureWerk / Hamilton Beach Edition",
+    title: "PureWerk SpeedChop 700™ Kompakt-Multizerkleinerer mit Öl-Dispenser & Edelstahlklinge",
+    shortTitle: "PureWerk SpeedChop 700™ Multizerkleinerer",
+    price: 115.00,
+    currency: "EUR",
+    availability: "Auf Lager",
+    image: "/chopper-pro.jpg",
+    url: "/produkt-multizerkleinerer.html"
   }
 };
 
@@ -330,11 +439,11 @@ function initScrollReveal() {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0.08 });
 
   els.forEach((el, idx) => {
     el.classList.add("reveal");
-    el.style.transitionDelay = `${(idx % 3) * 75}ms`;
+    el.style.transitionDelay = `${(idx % 3) * 65}ms`;
     observer.observe(el);
   });
 }
